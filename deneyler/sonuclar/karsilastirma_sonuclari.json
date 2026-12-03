@@ -1,0 +1,658 @@
+{
+  "degerlendirme_kumesi": "Doğrulama Kümesi (n = 518: 332 Sızıntı Yok, 186 Sızıntı Var)",
+  "egitim_kumesi": "Eğitim Kümesi (n = 1.148: 556 Sızıntı Yok, 592 Sızıntı Var)",
+  "test_kumesi_notu": "539 kayıtlık Test kümesi bu deneysel karşılaştırmada kesinlikle kullanılmamıştır.",
+  "karar_esigi": 0.3,
+  "standart_sapma_ddof": 1,
+  "anova_6_ortalama": [
+    {
+      "oznitelik": "EPS1_ortalama",
+      "anova_f_skoru": 380.03684292829166,
+      "p_degeri": 2.529410778249126e-73,
+      "ort_yok_0": 2450.0841957434354,
+      "ort_var_1": 2529.8402143581407,
+      "sira": 1
+    },
+    {
+      "oznitelik": "FS1_ortalama",
+      "anova_f_skoru": 217.99755743404782,
+      "p_degeri": 2.7105962043435104e-45,
+      "ort_yok_0": 6.577640170863309,
+      "ort_var_1": 5.720979611486487,
+      "sira": 2
+    },
+    {
+      "oznitelik": "PS1_ortalama",
+      "anova_f_skoru": 153.00748734304193,
+      "p_degeri": 4.43835201058464e-33,
+      "ort_yok_0": 158.6801663998801,
+      "ort_var_1": 162.10524456925708,
+      "sira": 3
+    },
+    {
+      "oznitelik": "PS2_ortalama",
+      "anova_f_skoru": 139.73325267993872,
+      "p_degeri": 1.661358222033815e-30,
+      "ort_yok_0": 107.56038995563556,
+      "ort_var_1": 111.03256384515784,
+      "sira": 4
+    },
+    {
+      "oznitelik": "TS1_ortalama",
+      "anova_f_skoru": 21.62243821587252,
+      "p_degeri": 3.7051195963211024e-06,
+      "ort_yok_0": 47.83663276378897,
+      "ort_var_1": 45.57517153716216,
+      "sira": 5
+    },
+    {
+      "oznitelik": "VS1_ortalama",
+      "anova_f_skoru": 0.10549129958634476,
+      "p_degeri": 0.74539608171742,
+      "ort_yok_0": 0.6206504496402878,
+      "ort_var_1": 0.6218754504504505,
+      "sira": 6
+    }
+  ],
+  "anova_12_oznitelik": [
+    {
+      "oznitelik": "EPS1_ortalama",
+      "tur": "Ortalama",
+      "anova_f_skoru": 380.03684292829166,
+      "p_degeri": 2.529410778249126e-73,
+      "ort_yok_0": 2450.0841957434354,
+      "ort_var_1": 2529.8402143581407,
+      "sira": 1
+    },
+    {
+      "oznitelik": "FS1_ortalama",
+      "tur": "Ortalama",
+      "anova_f_skoru": 217.99755743404782,
+      "p_degeri": 2.7105962043435104e-45,
+      "ort_yok_0": 6.577640170863309,
+      "ort_var_1": 5.720979611486487,
+      "sira": 2
+    },
+    {
+      "oznitelik": "VS1_std",
+      "tur": "Standart Sapma (ddof=1)",
+      "anova_f_skoru": 185.6692697404744,
+      "p_degeri": 2.7004621408814152e-39,
+      "ort_yok_0": 0.05851420054538096,
+      "ort_var_1": 0.03515813415842354,
+      "sira": 3
+    },
+    {
+      "oznitelik": "PS2_std",
+      "tur": "Standart Sapma (ddof=1)",
+      "anova_f_skoru": 158.51181369377855,
+      "p_degeri": 3.875478514791178e-34,
+      "ort_yok_0": 46.596146787296256,
+      "ort_var_1": 49.00403582751008,
+      "sira": 4
+    },
+    {
+      "oznitelik": "PS1_ortalama",
+      "tur": "Ortalama",
+      "anova_f_skoru": 153.00748734304193,
+      "p_degeri": 4.43835201058464e-33,
+      "ort_yok_0": 158.6801663998801,
+      "ort_var_1": 162.10524456925708,
+      "sira": 5
+    },
+    {
+      "oznitelik": "TS1_std",
+      "tur": "Standart Sapma (ddof=1)",
+      "anova_f_skoru": 147.4461299943572,
+      "p_degeri": 5.271109749027986e-32,
+      "ort_yok_0": 0.21907383186317508,
+      "ort_var_1": 0.18454084510490848,
+      "sira": 6
+    },
+    {
+      "oznitelik": "PS2_ortalama",
+      "tur": "Ortalama",
+      "anova_f_skoru": 139.73325267993872,
+      "p_degeri": 1.661358222033815e-30,
+      "ort_yok_0": 107.56038995563556,
+      "ort_var_1": 111.03256384515784,
+      "sira": 7
+    },
+    {
+      "oznitelik": "EPS1_std",
+      "tur": "Standart Sapma (ddof=1)",
+      "anova_f_skoru": 100.38454838097724,
+      "p_degeri": 1.0451694278368218e-22,
+      "ort_yok_0": 196.6343894653197,
+      "ort_var_1": 213.05769231134184,
+      "sira": 8
+    },
+    {
+      "oznitelik": "PS1_std",
+      "tur": "Standart Sapma (ddof=1)",
+      "anova_f_skoru": 90.665367860746,
+      "p_degeri": 9.71130087271656e-21,
+      "ort_yok_0": 14.823715776783626,
+      "ort_var_1": 15.989479353266967,
+      "sira": 9
+    },
+    {
+      "oznitelik": "TS1_ortalama",
+      "tur": "Ortalama",
+      "anova_f_skoru": 21.62243821587252,
+      "p_degeri": 3.7051195963211024e-06,
+      "ort_yok_0": 47.83663276378897,
+      "ort_var_1": 45.57517153716216,
+      "sira": 10
+    },
+    {
+      "oznitelik": "FS1_std",
+      "tur": "Standart Sapma (ddof=1)",
+      "anova_f_skoru": 17.065897182643983,
+      "p_degeri": 3.872876554460276e-05,
+      "ort_yok_0": 3.0223687444248997,
+      "ort_var_1": 3.071428985167716,
+      "sira": 11
+    },
+    {
+      "oznitelik": "VS1_ortalama",
+      "tur": "Ortalama",
+      "anova_f_skoru": 0.10549129958634476,
+      "p_degeri": 0.74539608171742,
+      "ort_yok_0": 0.6206504496402878,
+      "ort_var_1": 0.6218754504504505,
+      "sira": 12
+    }
+  ],
+  "yuksek_korelasyon_6": [
+    {
+      "oznitelik_1": "PS1_ortalama",
+      "oznitelik_2": "PS2_ortalama",
+      "r_genel": 0.9948,
+      "r_sinif_0": 0.9825,
+      "r_sinif_1": 0.997
+    },
+    {
+      "oznitelik_1": "PS2_ortalama",
+      "oznitelik_2": "FS1_ortalama",
+      "r_genel": -0.9525,
+      "r_sinif_0": -0.7728,
+      "r_sinif_1": -0.9719
+    },
+    {
+      "oznitelik_1": "PS1_ortalama",
+      "oznitelik_2": "FS1_ortalama",
+      "r_genel": -0.9303,
+      "r_sinif_0": -0.6882,
+      "r_sinif_1": -0.9582
+    },
+    {
+      "oznitelik_1": "TS1_ortalama",
+      "oznitelik_2": "VS1_ortalama",
+      "r_genel": 0.9275,
+      "r_sinif_0": 0.9391,
+      "r_sinif_1": 0.9474
+    },
+    {
+      "oznitelik_1": "PS1_ortalama",
+      "oznitelik_2": "EPS1_ortalama",
+      "r_genel": 0.8365,
+      "r_sinif_0": 0.8681,
+      "r_sinif_1": 0.8462
+    },
+    {
+      "oznitelik_1": "PS2_ortalama",
+      "oznitelik_2": "EPS1_ortalama",
+      "r_genel": 0.7915,
+      "r_sinif_0": 0.7876,
+      "r_sinif_1": 0.8151
+    },
+    {
+      "oznitelik_1": "FS1_ortalama",
+      "oznitelik_2": "VS1_ortalama",
+      "r_genel": -0.6662,
+      "r_sinif_0": -0.4213,
+      "r_sinif_1": -0.8243
+    },
+    {
+      "oznitelik_1": "EPS1_ortalama",
+      "oznitelik_2": "TS1_ortalama",
+      "r_genel": -0.4101,
+      "r_sinif_0": -0.8784,
+      "r_sinif_1": -0.054
+    },
+    {
+      "oznitelik_1": "EPS1_ortalama",
+      "oznitelik_2": "VS1_ortalama",
+      "r_genel": -0.13,
+      "r_sinif_0": -0.7375,
+      "r_sinif_1": 0.1689
+    }
+  ],
+  "yuksek_korelasyon_12": [
+    {
+      "oznitelik_1": "PS1_std",
+      "oznitelik_2": "EPS1_std",
+      "pearson_r": 0.999
+    },
+    {
+      "oznitelik_1": "PS1_ortalama",
+      "oznitelik_2": "PS2_ortalama",
+      "pearson_r": 0.9948
+    },
+    {
+      "oznitelik_1": "PS2_ortalama",
+      "oznitelik_2": "PS2_std",
+      "pearson_r": 0.9882
+    },
+    {
+      "oznitelik_1": "PS1_ortalama",
+      "oznitelik_2": "PS2_std",
+      "pearson_r": 0.9831
+    },
+    {
+      "oznitelik_1": "FS1_ortalama",
+      "oznitelik_2": "PS2_std",
+      "pearson_r": -0.9748
+    },
+    {
+      "oznitelik_1": "FS1_ortalama",
+      "oznitelik_2": "EPS1_std",
+      "pearson_r": -0.9602
+    },
+    {
+      "oznitelik_1": "FS1_ortalama",
+      "oznitelik_2": "PS1_std",
+      "pearson_r": -0.9535
+    },
+    {
+      "oznitelik_1": "PS2_ortalama",
+      "oznitelik_2": "FS1_ortalama",
+      "pearson_r": -0.9525
+    },
+    {
+      "oznitelik_1": "PS1_ortalama",
+      "oznitelik_2": "FS1_ortalama",
+      "pearson_r": -0.9303
+    },
+    {
+      "oznitelik_1": "FS1_std",
+      "oznitelik_2": "EPS1_std",
+      "pearson_r": 0.9296
+    },
+    {
+      "oznitelik_1": "TS1_ortalama",
+      "oznitelik_2": "VS1_ortalama",
+      "pearson_r": 0.9275
+    },
+    {
+      "oznitelik_1": "PS2_std",
+      "oznitelik_2": "EPS1_std",
+      "pearson_r": 0.927
+    },
+    {
+      "oznitelik_1": "PS1_std",
+      "oznitelik_2": "FS1_std",
+      "pearson_r": 0.9245
+    },
+    {
+      "oznitelik_1": "PS1_std",
+      "oznitelik_2": "PS2_std",
+      "pearson_r": 0.9143
+    },
+    {
+      "oznitelik_1": "PS2_std",
+      "oznitelik_2": "FS1_std",
+      "pearson_r": 0.8959
+    },
+    {
+      "oznitelik_1": "PS2_ortalama",
+      "oznitelik_2": "EPS1_std",
+      "pearson_r": 0.8801
+    },
+    {
+      "oznitelik_1": "PS2_ortalama",
+      "oznitelik_2": "PS1_std",
+      "pearson_r": 0.8647
+    },
+    {
+      "oznitelik_1": "FS1_ortalama",
+      "oznitelik_2": "FS1_std",
+      "pearson_r": -0.8593
+    },
+    {
+      "oznitelik_1": "PS2_ortalama",
+      "oznitelik_2": "FS1_std",
+      "pearson_r": 0.858
+    },
+    {
+      "oznitelik_1": "PS1_ortalama",
+      "oznitelik_2": "EPS1_std",
+      "pearson_r": 0.8474
+    },
+    {
+      "oznitelik_1": "PS1_ortalama",
+      "oznitelik_2": "FS1_std",
+      "pearson_r": 0.8428
+    },
+    {
+      "oznitelik_1": "PS1_ortalama",
+      "oznitelik_2": "EPS1_ortalama",
+      "pearson_r": 0.8365
+    },
+    {
+      "oznitelik_1": "PS1_ortalama",
+      "oznitelik_2": "PS1_std",
+      "pearson_r": 0.8295
+    },
+    {
+      "oznitelik_1": "PS2_ortalama",
+      "oznitelik_2": "EPS1_ortalama",
+      "pearson_r": 0.7915
+    },
+    {
+      "oznitelik_1": "VS1_ortalama",
+      "oznitelik_2": "PS1_std",
+      "pearson_r": 0.7805
+    },
+    {
+      "oznitelik_1": "VS1_ortalama",
+      "oznitelik_2": "EPS1_std",
+      "pearson_r": 0.7621
+    },
+    {
+      "oznitelik_1": "EPS1_ortalama",
+      "oznitelik_2": "PS2_std",
+      "pearson_r": 0.7448
+    }
+  ],
+  "deney_sonuclari": [
+    {
+      "deney_adi": "1. Temel Model (6 Ortalama)",
+      "kategori": "Feature Selection",
+      "oznitelik_sayisi": 6,
+      "secilen_oznitelikler": [
+        "PS1_ortalama",
+        "PS2_ortalama",
+        "FS1_ortalama",
+        "EPS1_ortalama",
+        "TS1_ortalama",
+        "VS1_ortalama"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.6776061776061776,
+      "precision": 0.5655172413793104,
+      "recall": 0.44086021505376344,
+      "f1_score": 0.4954682779456193,
+      "tn": 269,
+      "fp": 63,
+      "fn": 104,
+      "tp": 82,
+      "f1_esik_050": 0.33183856502242154,
+      "recall_esik_050": 0.1989247311827957
+    },
+    {
+      "deney_adi": "2. PS2 Çıkarılmış (5 Ortalama: PS1, FS1, EPS1, TS1, VS1)",
+      "kategori": "Feature Selection",
+      "oznitelik_sayisi": 5,
+      "secilen_oznitelikler": [
+        "PS1_ortalama",
+        "FS1_ortalama",
+        "EPS1_ortalama",
+        "TS1_ortalama",
+        "VS1_ortalama"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.3590733590733591,
+      "precision": 0.29022988505747127,
+      "recall": 0.543010752688172,
+      "f1_score": 0.3782771535580524,
+      "tn": 85,
+      "fp": 247,
+      "fn": 85,
+      "tp": 101,
+      "f1_esik_050": 0.5384615384615384,
+      "recall_esik_050": 0.3763440860215054
+    },
+    {
+      "deney_adi": "3.1. SelectKBest (k=2: FS1, EPS1)",
+      "kategori": "Feature Selection",
+      "oznitelik_sayisi": 2,
+      "secilen_oznitelikler": [
+        "FS1_ortalama",
+        "EPS1_ortalama"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.3474903474903475,
+      "precision": 0.2853107344632768,
+      "recall": 0.543010752688172,
+      "f1_score": 0.37407407407407406,
+      "tn": 79,
+      "fp": 253,
+      "fn": 85,
+      "tp": 101,
+      "f1_esik_050": 0.5962264150943396,
+      "recall_esik_050": 0.42473118279569894
+    },
+    {
+      "deney_adi": "3.2. SelectKBest (k=3: PS1, FS1, EPS1)",
+      "kategori": "Feature Selection",
+      "oznitelik_sayisi": 3,
+      "secilen_oznitelikler": [
+        "PS1_ortalama",
+        "FS1_ortalama",
+        "EPS1_ortalama"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.5308880308880309,
+      "precision": 0.38996138996138996,
+      "recall": 0.543010752688172,
+      "f1_score": 0.45393258426966293,
+      "tn": 174,
+      "fp": 158,
+      "fn": 85,
+      "tp": 101,
+      "f1_esik_050": 0.4034334763948498,
+      "recall_esik_050": 0.25268817204301075
+    },
+    {
+      "deney_adi": "3.3. SelectKBest (k=4: PS1, PS2, FS1, EPS1)",
+      "kategori": "Feature Selection",
+      "oznitelik_sayisi": 4,
+      "secilen_oznitelikler": [
+        "PS1_ortalama",
+        "PS2_ortalama",
+        "FS1_ortalama",
+        "EPS1_ortalama"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.7200772200772201,
+      "precision": 1.0,
+      "recall": 0.22043010752688172,
+      "f1_score": 0.36123348017621143,
+      "tn": 332,
+      "fp": 0,
+      "fn": 145,
+      "tp": 41,
+      "f1_esik_050": 0.33183856502242154,
+      "recall_esik_050": 0.1989247311827957
+    },
+    {
+      "deney_adi": "3.4. SelectKBest (k=5: PS1, PS2, FS1, EPS1, TS1)",
+      "kategori": "Feature Selection",
+      "oznitelik_sayisi": 5,
+      "secilen_oznitelikler": [
+        "PS1_ortalama",
+        "PS2_ortalama",
+        "FS1_ortalama",
+        "EPS1_ortalama",
+        "TS1_ortalama"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.7162162162162162,
+      "precision": 0.7010309278350515,
+      "recall": 0.3655913978494624,
+      "f1_score": 0.48056537102473496,
+      "tn": 303,
+      "fp": 29,
+      "fn": 118,
+      "tp": 68,
+      "f1_esik_050": 0.33183856502242154,
+      "recall_esik_050": 0.1989247311827957
+    },
+    {
+      "deney_adi": "4.1. 12 Öznitelik (6 Ortalama + 6 Standart Sapma)",
+      "kategori": "Feature Extraction",
+      "oznitelik_sayisi": 12,
+      "secilen_oznitelikler": [
+        "PS1_ortalama",
+        "PS2_ortalama",
+        "FS1_ortalama",
+        "EPS1_ortalama",
+        "TS1_ortalama",
+        "VS1_ortalama",
+        "PS1_std",
+        "PS2_std",
+        "FS1_std",
+        "EPS1_std",
+        "TS1_std",
+        "VS1_std"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.7123552123552124,
+      "precision": 1.0,
+      "recall": 0.1989247311827957,
+      "f1_score": 0.33183856502242154,
+      "tn": 332,
+      "fp": 0,
+      "fn": 149,
+      "tp": 37,
+      "f1_esik_050": 0.33183856502242154,
+      "recall_esik_050": 0.1989247311827957
+    },
+    {
+      "deney_adi": "4.2. Yalnızca 6 Standart Sapma (PS1_std..VS1_std)",
+      "kategori": "Feature Extraction",
+      "oznitelik_sayisi": 6,
+      "secilen_oznitelikler": [
+        "PS1_std",
+        "PS2_std",
+        "FS1_std",
+        "EPS1_std",
+        "TS1_std",
+        "VS1_std"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.7123552123552124,
+      "precision": 1.0,
+      "recall": 0.1989247311827957,
+      "f1_score": 0.33183856502242154,
+      "tn": 332,
+      "fp": 0,
+      "fn": 149,
+      "tp": 37,
+      "f1_esik_050": 0.33183856502242154,
+      "recall_esik_050": 0.1989247311827957
+    },
+    {
+      "deney_adi": "4.3. PS2 Hariç 10 Öznitelik (5 Ortalama + 5 Std)",
+      "kategori": "Feature Extraction + Selection",
+      "oznitelik_sayisi": 10,
+      "secilen_oznitelikler": [
+        "PS1_ortalama",
+        "FS1_ortalama",
+        "EPS1_ortalama",
+        "TS1_ortalama",
+        "VS1_ortalama",
+        "PS1_std",
+        "FS1_std",
+        "EPS1_std",
+        "TS1_std",
+        "VS1_std"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.7741312741312741,
+      "precision": 1.0,
+      "recall": 0.3709677419354839,
+      "f1_score": 0.5411764705882353,
+      "tn": 332,
+      "fp": 0,
+      "fn": 117,
+      "tp": 69,
+      "f1_esik_050": 0.33183856502242154,
+      "recall_esik_050": 0.1989247311827957
+    },
+    {
+      "deney_adi": "4.4. 12 Öznitelikten SelectKBest (k=4)",
+      "kategori": "Feature Extraction + Selection",
+      "oznitelik_sayisi": 4,
+      "secilen_oznitelikler": [
+        "FS1_ortalama",
+        "EPS1_ortalama",
+        "PS2_std",
+        "VS1_std"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.36486486486486486,
+      "precision": 0.3008356545961003,
+      "recall": 0.5806451612903226,
+      "f1_score": 0.3963302752293578,
+      "tn": 81,
+      "fp": 251,
+      "fn": 78,
+      "tp": 108,
+      "f1_esik_050": 0.6022304832713755,
+      "recall_esik_050": 0.43548387096774194
+    },
+    {
+      "deney_adi": "4.5. 12 Öznitelikten SelectKBest (k=6)",
+      "kategori": "Feature Extraction + Selection",
+      "oznitelik_sayisi": 6,
+      "secilen_oznitelikler": [
+        "PS1_ortalama",
+        "FS1_ortalama",
+        "EPS1_ortalama",
+        "PS2_std",
+        "TS1_std",
+        "VS1_std"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.36486486486486486,
+      "precision": 0.2915451895043732,
+      "recall": 0.5376344086021505,
+      "f1_score": 0.3780718336483932,
+      "tn": 89,
+      "fp": 243,
+      "fn": 86,
+      "tp": 100,
+      "f1_esik_050": 0.4386422976501306,
+      "recall_esik_050": 0.45161290322580644
+    },
+    {
+      "deney_adi": "4.6. 12 Öznitelikten SelectKBest (k=8)",
+      "kategori": "Feature Extraction + Selection",
+      "oznitelik_sayisi": 8,
+      "secilen_oznitelikler": [
+        "PS1_ortalama",
+        "PS2_ortalama",
+        "FS1_ortalama",
+        "EPS1_ortalama",
+        "PS2_std",
+        "EPS1_std",
+        "TS1_std",
+        "VS1_std"
+      ],
+      "esik": 0.3,
+      "accuracy": 0.7239382239382239,
+      "precision": 1.0,
+      "recall": 0.23118279569892472,
+      "f1_score": 0.37554585152838427,
+      "tn": 332,
+      "fp": 0,
+      "fn": 143,
+      "tp": 43,
+      "f1_esik_050": 0.33183856502242154,
+      "recall_esik_050": 0.1989247311827957
+    }
+  ]
+}

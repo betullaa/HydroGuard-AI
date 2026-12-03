@@ -1,0 +1,31 @@
+# Python sanal ortamı ve derlenmiş önbellek dosyaları
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ham UCI veri seti dosyaları (~530,5 MB; resmî UCI bağlantısından indirilebilir)
+# Not: veri/islenmis/ içindeki küçük CSV dosyaları uygulamanın doğrudan çalışması için korunur
+veri/ham/
+*.zip
+*.tar.gz
+
+# Gizli ortam değişkenleri, kimlik bilgileri ve Streamlit sırları
+.env
+.env.*
+.streamlit/secrets.toml
+*secret*
+*credentials*
+*.pem
+*.key
+
+# IDE, ajan sohbet kayıtları ve işletim sistemi geçici dosyaları
+.gemini/
+.vscode/
+.idea/
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

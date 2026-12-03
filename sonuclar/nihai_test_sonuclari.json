@@ -1,0 +1,85 @@
+{
+  "model_adi": "Gaussian Naive Bayes (GaussianNB)",
+  "kullanilan_oznitelikler": [
+    "PS1_ortalama",
+    "PS2_ortalama",
+    "FS1_ortalama",
+    "EPS1_ortalama",
+    "TS1_ortalama",
+    "VS1_ortalama"
+  ],
+  "test_kayit_sayisi": 539,
+  "test_grup_sayisi": 10,
+  "test_sinif_dagilimi": {
+    "sizinti_yok_0": 333,
+    "sizinti_var_1": 206
+  },
+  "nihai_karar_esigi": 0.3,
+  "test_metrikleri": {
+    "accuracy": 0.749536,
+    "precision": 0.858586,
+    "recall": 0.412621,
+    "f1_score": 0.557377,
+    "tp": 85,
+    "tn": 319,
+    "fp": 14,
+    "fn": 121
+  },
+  "kararlilik_bayragi_alt_gruplari": {
+    "bayrak_0": {
+      "kayit_sayisi": 300,
+      "gercek_sizinti_yok_0": 100,
+      "gercek_sizinti_var_1": 200,
+      "accuracy": 0.57,
+      "precision": 0.873684,
+      "recall": 0.415,
+      "f1_score": 0.562712,
+      "tp": 83,
+      "tn": 88,
+      "fp": 12,
+      "fn": 117
+    },
+    "bayrak_1": {
+      "kayit_sayisi": 239,
+      "gercek_sizinti_yok_0": 233,
+      "gercek_sizinti_var_1": 6,
+      "accuracy": 0.974895,
+      "precision": 0.5,
+      "recall": 0.333333,
+      "f1_score": 0.4,
+      "tp": 2,
+      "tn": 231,
+      "fp": 2,
+      "fn": 4
+    }
+  },
+  "dogrulama_karsilastirma": {
+    "kayit_sayisi": 518,
+    "esik_0_50": {
+      "accuracy": 0.712355,
+      "precision": 1.0,
+      "recall": 0.198925,
+      "f1_score": 0.331839,
+      "tp": 37,
+      "tn": 332,
+      "fp": 0,
+      "fn": 149
+    },
+    "esik_0_30": {
+      "accuracy": 0.677606,
+      "precision": 0.565517,
+      "recall": 0.44086,
+      "f1_score": 0.495468,
+      "tp": 82,
+      "tn": 269,
+      "fp": 63,
+      "fn": 104
+    }
+  },
+  "degerlendirme_tarihi": "2026-11-21T15:36:28",
+  "aciklamalar": {
+    "veri_ayrimi": "B yöntemi (48 çalışma koşulu grubu: soğutucu+valf+akümülatör), StratifiedGroupKFold (random_state=42)",
+    "esik_secimi": "0.30 kararı test sonuçları görülmeden doğrulama analizine dayanarak sabitlenmiştir.",
+    "olasilik_uyarisi": "GaussianNB sınıf olasılıkları yüksek öznitelik korelasyonu (PS1-PS2) nedeniyle kesin fiziksel arıza olasılığı olarak doğrulanmamıştır; karar skoru olarak yorumlanmalıdır."
+  }
+}
